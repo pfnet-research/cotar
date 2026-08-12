@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cotar"
+version = "0.2.0"
+description = "bond-order predictor - bond prediction from 3D molecular coordinates using Graph Neural Networks (reduced peer-review evaluation release)"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+license = { file = "LICENSE" }
+keywords = ["chemistry", "machine-learning", "graph-neural-networks", "molecular-modeling", "bond-prediction"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Core dependencies for inference and the minimal demonstration training example.
+dependencies = [
+    # torch < 2.11: 2.11 dropped NVIDIA Volta (sm_70 / V100) support.
+    "torch>=2.0.0,<2.11",
+    "numpy>=1.20.0",
+    "vesin>=0.4.0",
+    "rdkit==2024.9.4",
+]
+
+# Use the CUDA 12.8 PyTorch build (supports NVIDIA V100 / sm_70).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu128" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cotar"]
+artifacts = [
+    "src/cotar/pretrained/*.pt",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/README.md",
+    "/LICENSE",
+    "/data",
+    "/examples",
+]

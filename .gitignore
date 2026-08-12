@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Build artifacts
+build/
+dist/
+outputs/
+*.whl
+*.tar.gz
+
+# Environments
+.venv/
+venv/
+.env

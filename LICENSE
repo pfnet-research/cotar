@@ -1,0 +1,49 @@
+COTAR Peer-Review Evaluation License
+
+Copyright (c) 2026 Preferred Networks, Inc. All rights reserved.
+
+COTAR is authored and owned by Preferred Networks, Inc.
+
+This software, the accompanying pretrained model, and the demonstration data
+(collectively, the "Materials") are provided SOLELY to support the academic
+peer review and scientific evaluation of the associated manuscript.
+
+PERMITTED USE
+
+Subject to the restrictions below, you are granted a limited, non-exclusive,
+non-transferable, revocable right to:
+
+  1. View and read the source code of the Materials.
+  2. Install and run the Materials locally for the sole purpose of evaluating
+     and reproducing the inference behaviour described in the manuscript.
+  3. Run the bundled demonstration training example locally, using only the
+     bundled demonstration data, and create local checkpoints solely for the
+     academic peer-review and scientific-evaluation purposes stated above.
+
+RESTRICTIONS
+
+You may NOT, without the prior written permission of the copyright holder:
+
+  1. Redistribute, publish, sublicense, or otherwise make the Materials (in
+     whole or in part) available to any third party.
+  2. Use the Materials, or any part of them, for any commercial purpose.
+  3. Except for the local demonstration training expressly permitted above,
+     create or distribute derivative works based on the Materials, including
+     training, fine-tuning, or deriving new models from them.
+  4. Use the Materials in production or for any purpose other than the academic
+     evaluation described above.
+
+This is a deliberately reduced release. It includes only a minimal training
+example for the bundled demonstration structures. The complete raw trajectory
+collection and the internal data-generation, production-training, and
+large-scale quantitative-evaluation code and infrastructure are intentionally
+NOT included.
+
+NO WARRANTY
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR OR
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THE MATERIALS OR THE USE OR OTHER DEALINGS IN THE MATERIALS.
