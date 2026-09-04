@@ -1,20 +1,14 @@
-# COTAR — bond-order predictor (peer-review evaluation release)
+# CoTAR — bond-order predictor (evaluation release)
 
-COTAR predicts chemical bond types (single / double / triple / aromatic) directly
-from the 3D coordinates of a molecule, using a Graph Neural Network.
+CoTAR predicts chemical bond types (single / double / triple / aromatic) directly
+from the 3D coordinates of a molecule using a graph neural network.
 
-> **This is a reduced release prepared for academic peer review and scientific evaluation.**
-> It provides the core inference implementation, a pinned software environment,
-> demonstration structures, a minimal demonstration-only training script, and
-> runnable examples. The complete raw trajectory collection and the internal
-> data-generation, production-training, and large-scale evaluation infrastructure
-> are not publicly distributed because they depend on proprietary data and internal
-> computing systems. This release demonstrates the COTAR workflow; it does not
-> reproduce the complete benchmark. See `LICENSE` for usage terms.
-
-Additional non-confidential materials may be available from the corresponding
-author upon reasonable request, subject to permission from the data owner where
-applicable.
+> **This repository provides a reduced release for academic evaluation.**
+> It includes the core inference implementation, a pinned software environment,
+> demonstration structures, a minimal training example, and runnable examples.
+> Machine-readable numerical data underlying Figures 2 and 3 and Tables 1–3
+> of the associated article are provided with the article as Supporting Information.
+> See `LICENSE` for usage terms.
 
 ## Installation
 
